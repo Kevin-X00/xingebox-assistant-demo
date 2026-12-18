@@ -104,7 +104,7 @@
 `Assistant.App.exe` SHA-256：
 
 ```
-adb11778be4561fe197ec6ea63aa855ca57b683dc27e480ed1932ab8ab95b01d
+ff0a11c098ff6dac5d5f8fee6317047e54971fa587ea51959046ef83bf7e2c29
 ```
 
 构建日期：2026-12-18
